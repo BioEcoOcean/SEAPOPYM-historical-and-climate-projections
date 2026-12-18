@@ -3,7 +3,7 @@
 This repository documents the climate projections of zooplankton and micronekton biomass simulated with
 SeapoPym for BioEcoOcean Deliverable D3.3, *Zooplankton EOV modelling* (Section 5,
 https://doi.org/10.5281/zenodo.25329198). **The data are not stored here: they are archived on Zenodo,
-[DOI TO BE RESERVED].**
+https://doi.org/10.5281/zenodo.25388973.**
 
 The projections give the monthly biomass of eight functional groups, two of mesozooplankton and six of
 micronekton, on a global 1° grid from 1959 to 2087, under two climate models and three emission scenarios.
@@ -99,7 +99,7 @@ projections, with SeapoPym (Lehodey et al., 2026) and the forcings (Guihou et al
 
 > Albernhe, S., Lehodey, J., Lehodey, P., Guihou, K., Temple Boyer, J., and Ciavatta, S.: SEAPOPYM climate
 > projections: zooplankton and micronekton biomass under CMIP6 scenarios, 1959–2087, Zenodo,
-> [DOI TO BE RESERVED], 2026.
+> https://doi.org/10.5281/zenodo.25388973, 2026.
 
 ## Licence
 
