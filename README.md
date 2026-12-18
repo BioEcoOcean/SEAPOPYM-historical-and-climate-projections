@@ -97,7 +97,7 @@ annual_stock = stock.groupby("time.year").mean()
 Please cite the Zenodo record and BioEcoOcean Deliverable D3.3 (Albernhe et al., 2026) when using these
 projections, with SeapoPym (Lehodey et al., 2026) and the forcings (Guihou et al., in preparation):
 
-> Albernhe, S., Lehodey, J., Lehodey, P., Guihou, K., Temple Boyer, J., and Ciavatta, S.: SEAPOPYM climate
+> Lehodey, J., Albernhe, S., Lehodey, P., Guihou, K., Temple Boyer, J., and Ciavatta, S.: SEAPOPYM climate
 > projections: zooplankton and micronekton biomass under CMIP6 scenarios, 1959–2087, Zenodo,
 > https://doi.org/10.5281/zenodo.25388973, 2026.
 
